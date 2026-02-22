@@ -1,0 +1,53 @@
+DOUALA, CAMEROUN
+(237) 659 374 126
+kamtchuengrayan@gmail.com
+RAYANE KAMTCHUENG
+PROFIL
+Développeur FullStack junior spécialisé dans le développement d’applications web modernes et
+performantes, de la conception frontend à l’intégration backend via APIs REST.
+EXPÉRIENCE PROFESSIONNELLE et ACADÉMIQUE
+Katika Web3 – Douala, Cameroun
+Développeur Frontend
+JAN 2025 - PRÉSENT
+●
+Conception et développement d’une application sécurisée Web3 de transfert d’argent,
+responsive et sécurisée.
+●
+●
+Développement frontend avec Next.js et gestion d’état utilisateur via Redux.
+Intégration d’APIs REST sécurisées pour la gestion des utilisateurs et des
+transactions.
+●
+●
+Optimisation de l’expérience utilisateur et réduction de la latence.
+Implémentation du multilinguisme du contenu de l’application et détection de la langue
+de l’utilisateur.
+●
+Implémentation de notifications et communication en temps réel via websockets.
+Katika Web3 – Douala, Cameroun
+Développeur Fullstack (Stage académique)
+Oct 2024 - Déc 2024
+●
+Conception et développement d’une plateforme de suivi des nouvelles recrues en
+●
+●
+●
+●
+entreprise.
+Définition des modèles de données et architecture backend structurée (Laravel).
+Création d’APIs REST pour la gestion des utilisateurs et des workflows internes.
+Développement d’interfaces utilisateurs intuitives (ReactJs).
+Développement et Intégration d’un chatbot (Python, Rasa) pour l’assistance interne.
+FORMATION
+École Normale Supérieure d’Enseignement Technique(ENSET) — Douala
+JUIL 2024 - DEC 2024: Licence Technologique, spécialité Génie Informatique.
+CERTIFICATIONS: Programme de simulation d’emploi Blackbird – Développement logiciel (2025)
+COMPÉTENCES
+Frontend: React.js, Next.js, Redux, HTML5, CSS3, TailwindCSS
+Backend: Node.js, Express.js, Laravel, APIs REST
+Mobile: Flutter, Dart
+Chatbots & IA: Python, Rasa
+Bases de données: MySQL, PostgreSQL
+INFORMATIONS SUPPLÉMENTAIRES
+Langues: Français (natif), Anglais (courant)
+Activités: Développement personnel, lecture
