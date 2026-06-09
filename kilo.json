@@ -1,0 +1,17 @@
+{
+  "model": "kilo/auto",
+  "permission": {
+    "edit": {
+      "*.html": "allow",
+      "*.css": "allow", 
+      "*.js": "allow",
+      "*.png": "allow",
+      "*.json": "allow",
+      "*": "ask"
+    },
+    "bash": {
+      "python3*": "allow",
+      "npm*": "allow"
+    }
+  }
+}
