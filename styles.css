@@ -701,26 +701,37 @@ footer {
 /* Responsive */
 @media (max-width: 809px) {
     .hero-title {
-        font-size: 12vw;
+        font-size: 11vw;
+        padding: 0 16px;
+        white-space: normal;
     }
 
     .hero-headline-sec {
-        align-items: flex-end;
-        padding-bottom: 20vh;
+        align-items: center;
+        padding: 0 20px 18vh;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-role {
+        font-size: 14px;
+        padding: 8px 18px;
+        text-align: center;
     }
 
     .socials {
-        bottom: 32px;
-        right: 20px;
-        left: auto;
-        align-items: flex-end;
+        bottom: 96px;
+        right: auto;
+        left: 20px;
+        align-items: flex-start;
     }
 
     .hero-subtitle {
         bottom: 32px;
         left: 20px;
-        right: auto;
+        right: 20px;
         text-align: left;
+        font-size: 15px;
     }
 
     .timeline-item {
