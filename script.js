@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 this.baseX = this.x;
                 this.baseY = this.y;
                 this.density = (Math.random() * 30) + 1;
-                this.opacity = Math.random() * 0.5 + 0.1;
+                this.opacity = Math.random() * 0.45 + 0.3;
             }
 
             draw() {
@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         + ((particles[a].y - particles[b].y) * (particles[a].y - particles[b].y));
                     if (distance < (width / 10) * (height / 10)) {
                         let opacityValue = 1 - (distance / 20000);
-                        ctx.strokeStyle = `rgba(255, 68, 43, ${opacityValue * 0.2})`;
+                        ctx.strokeStyle = `rgba(255, 68, 43, ${opacityValue * 0.32})`;
                         ctx.lineWidth = 1;
                         ctx.beginPath();
                         ctx.moveTo(particles[a].x, particles[a].y);
@@ -181,5 +181,20 @@ document.addEventListener('DOMContentLoaded', () => {
         }, observerOptions);
 
         serviceBlocks.forEach(block => observer.observe(block));
+    }
+
+    // 5. SECTION REVEAL ON SCROLL (a11y-safe)
+    const revealTargets = document.querySelectorAll('.section-header, .project-card, .service-block, .contact-wrapper, .resume-wrapper');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        revealTargets.forEach(t => t.classList.add('reveal'));
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => entry.target.classList.add('revealed'), i * 90);
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        revealTargets.forEach(t => revealObserver.observe(t));
     }
 });
